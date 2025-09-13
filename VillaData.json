@@ -1,0 +1,603 @@
+[
+  {
+    "villaName": "Villa Nanne",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "4br": "63,000$ p/w",
+          "5br": "On demand"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "4br": "70,000$ p/w",
+          "5br": "On demand"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "4br": "161,000$ p/w",
+          "5br": "On demand"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Aura",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "4br": "55,000$ p/w",
+          "5br": "60,000$ p/w",
+          "6br": "65,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "4br": "80,000$ p/w",
+          "5br": "85,000$ p/w",
+          "6br": "90,000$ p/w"
+        }
+      },
+      {
+        "season": "Thanksgiving",
+        "prices": {
+          "6br": "90,000$ p/w"
+        }
+      },
+      {
+        "season": "Holidays",
+        "prices": {
+          "6br": "225,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Blanc Bleu",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "4br": "55,000$ p/w",
+          "5br": "60,000$ p/w",
+          "6br": "65,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "4br": "80,000$ p/w",
+          "5br": "85,000$ p/w",
+          "6br": "90,000$ p/w"
+        }
+      },
+      {
+        "season": "Thanksgiving",
+        "prices": {
+          "6br": "52,000$ p/w"
+        }
+      },
+      {
+        "season": "Bucket",
+        "prices": {
+          "6br": "90,000$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "6br": "225,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Casa Del Mar",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "4br": "30,000$ p/w",
+          "6br": "35,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "4br": "40,000$ p/w",
+          "6br": "45,000$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "6br": "149,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Caro",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "3br": "26,000$ p/w",
+          "4br": "32,000$ p/w",
+          "5br": "36,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "3br": "32,000$ p/w",
+          "4br": "40,000$ p/w",
+          "5br": "46,000$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "5br": "110,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Celadon",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "3br": "20,000$ p/w",
+          "4br": "25,000$ p/w",
+          "5br": "30,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "3br": "20,000$ p/w",
+          "4br": "25,000$ p/w",
+          "5br": "30,000$ p/w"
+        }
+      },
+      {
+        "season": "Thanksgiving",
+        "prices": {
+          "5br": "30,000$ p/w"
+        }
+      },
+      {
+        "season": "Bucket",
+        "prices": {
+          "5br": "50,000$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "5br": "120,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Colette",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "3br": "18,000$ p/w",
+          "4br": "20,000$ p/w",
+          "5br": "22,000$ p/w",
+          "6br": "24,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "3br": "25,000$ p/w",
+          "4br": "28,000$ p/w",
+          "5br": "30,000$ p/w",
+          "6br": "32,000$ p/w"
+        }
+      },
+      {
+        "season": "Christmas",
+        "prices": {
+          "6br": "50,000$ p/w"
+        }
+      },
+      {
+        "season": "New Year",
+        "prices": {
+          "2br": "70,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Le Moulin",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "2br": "17,000$ p/w",
+          "2br with suite": "19,000$ p/w",
+          "3br without suite": "18,500$ p/w",
+          "3br with suite": "20,500$ p/w",
+          "4br": "24,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "2br without suite": "23,000$ p/w",
+          "2br with suite": "25,000$ p/w",
+          "3br without suite": "26,000$ p/w",
+          "3br with suite": "28,000$ p/w",
+          "4br": "32,000$ p/w"
+        }
+      },
+      {
+        "season": "Thanksgiving",
+        "prices": {
+          "4br": "32,000$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "4br": "80,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa K",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "2br": "16,000$ p/w",
+          "4br": "19,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "2br": "24,000$ p/w",
+          "4br": "28,000$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "4br": "65,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa 4Ever",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "3br": "14,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "3br": "20,000$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "3br": "52,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Only View",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "2br": "12,500$ p/w",
+          "3br": "13,500$ p/w",
+          "4br": "15,500$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "2br": "18,500$ p/w",
+          "3br": "20,000$ p/w",
+          "4br": "21,500$ p/w"
+        }
+      },
+      {
+        "season": "Christmas",
+        "prices": {
+          "4br": "45,000$ p/w"
+        }
+      },
+      {
+        "season": "New Year",
+        "prices": {
+          "4br": "50,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Pasha",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "2br": "11,000$ p/w",
+          "3br": "12,000$ p/w",
+          "4br": "13,000$ p/w",
+          "5br": "13,000$ p/w",
+          "6br": "13,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "2br": "14,500$ p/w",
+          "3br": "15,500$ p/w",
+          "4br": "16,500$ p/w",
+          "5br": "16,500$ p/w",
+          "6br": "16,500$ p/w"
+        }
+      },
+      {
+        "season": "Thanksgiving",
+        "prices": {
+          "6br": "15,000$ p/w"
+        }
+      },
+      {
+        "season": "New Year",
+        "prices": {
+          "6br": "32,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Gypset",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "1br": "11,250$ p/w",
+          "2br": "13,250$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "1br": "15,000$ p/w",
+          "2br": "17,500$ p/w"
+        }
+      },
+      {
+        "season": "Christmas",
+        "prices": {
+          "2br": "50,000$ p/w"
+        }
+      },
+      {
+        "season": "New Year",
+        "prices": {
+          "2br": "70,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Golden View",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "1br": "7,000$ p/w",
+          "2br": "8,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "1br": "11,000$ p/w",
+          "2br": "12,000$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "2br": "25,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Neptune",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "2br": "9,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "2br": "15,000$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "2br": "35,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Essenia",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "2br": "8,900$ p/w",
+          "3br": "9,900$ p/w",
+          "4br": "10,900$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "2br": "12,900$ p/w",
+          "3br": "13,900$ p/w",
+          "4br": "14,900$ p/w"
+        }
+      },
+      {
+        "season": "Thanksgiving",
+        "prices": {
+          "4br": "10,900$ p/w"
+        }
+      },
+      {
+        "season": "Bucket",
+        "prices": {
+          "4br": "14,900$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "4br": "40,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Nolen",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "2br": "7,000$ p/w",
+          "3br": "7,500$ p/w",
+          "4br": "8,500$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "2br": "8,500$ p/w",
+          "3br": "9,000$ p/w",
+          "4br": "9,500$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "4br": "29,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Ti Rock",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "1br": "6,000$ p/w",
+          "2br": "7,500$ p/w",
+          "3br": "8,000$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "1br": "8,000$ p/w",
+          "2br": "9,000$ p/w",
+          "3br": "11,000$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "3br": "25,000$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Ted",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "1br": "5,830$ p/w",
+          "2br": "6,360$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "1br": "9,250$ p/w",
+          "2br": "9,950$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "2br": "23,500$ p/w"
+        }
+      }
+    ]
+  },
+  {
+    "villaName": "Villa Maracujida",
+    "seasons": [
+      {
+        "season": "Low Season",
+        "prices": {
+          "2br": "5,800$ p/w",
+          "3br": "7,200$ p/w"
+        }
+      },
+      {
+        "season": "High Season",
+        "prices": {
+          "2br": "9,600$ p/w",
+          "3br": "10,800$ p/w"
+        }
+      },
+      {
+        "season": "Festive",
+        "prices": {
+          "3br": "24,000$ p/w"
+        }
+      }
+    ]
+  }
+]
